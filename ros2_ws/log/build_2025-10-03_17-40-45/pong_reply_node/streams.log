@@ -1,0 +1,35 @@
+[6.077s] Invoking command in '/home/user/ros2_ws/src/pong_reply_node': PYTHONPATH=/home/user/ros2_ws/build/pong_reply_node/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/user/ros2_ws/install/pong_reply_node/lib/python3.10/site-packages:${PYTHONPATH} _=/usr/bin/env /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py egg_info --egg-base ../../build/pong_reply_node build --build-base /home/user/ros2_ws/build/pong_reply_node/build install --record /home/user/ros2_ws/build/pong_reply_node/install.log --single-version-externally-managed install_data
+[6.264s] /usr/local/lib/python3.10/dist-packages/setuptools/_distutils/dist.py:289: UserWarning: Unknown distribution option: 'tests_require'
+[6.264s]   warnings.warn(msg)
+[6.410s] running egg_info
+[6.433s] creating ../../build/pong_reply_node/pong_reply_node.egg-info
+[6.433s] writing ../../build/pong_reply_node/pong_reply_node.egg-info/PKG-INFO
+[6.433s] writing dependency_links to ../../build/pong_reply_node/pong_reply_node.egg-info/dependency_links.txt
+[6.434s] writing entry points to ../../build/pong_reply_node/pong_reply_node.egg-info/entry_points.txt
+[6.434s] writing requirements to ../../build/pong_reply_node/pong_reply_node.egg-info/requires.txt
+[6.434s] writing top-level names to ../../build/pong_reply_node/pong_reply_node.egg-info/top_level.txt
+[6.434s] writing manifest file '../../build/pong_reply_node/pong_reply_node.egg-info/SOURCES.txt'
+[6.483s] reading manifest file '../../build/pong_reply_node/pong_reply_node.egg-info/SOURCES.txt'
+[6.485s] writing manifest file '../../build/pong_reply_node/pong_reply_node.egg-info/SOURCES.txt'
+[6.485s] running build
+[6.485s] running build_py
+[6.485s] creating /home/user/ros2_ws/build/pong_reply_node/build/lib/pong_reply_node
+[6.485s] copying pong_reply_node/__init__.py -> /home/user/ros2_ws/build/pong_reply_node/build/lib/pong_reply_node
+[6.485s] copying pong_reply_node/pong.py -> /home/user/ros2_ws/build/pong_reply_node/build/lib/pong_reply_node
+[6.486s] running install
+[6.491s] running install_lib
+[6.514s] creating /home/user/ros2_ws/install/pong_reply_node/lib/python3.10/site-packages/pong_reply_node
+[6.514s] copying /home/user/ros2_ws/build/pong_reply_node/build/lib/pong_reply_node/__init__.py -> /home/user/ros2_ws/install/pong_reply_node/lib/python3.10/site-packages/pong_reply_node
+[6.514s] copying /home/user/ros2_ws/build/pong_reply_node/build/lib/pong_reply_node/pong.py -> /home/user/ros2_ws/install/pong_reply_node/lib/python3.10/site-packages/pong_reply_node
+[6.515s] byte-compiling /home/user/ros2_ws/install/pong_reply_node/lib/python3.10/site-packages/pong_reply_node/__init__.py to __init__.cpython-310.pyc
+[6.515s] byte-compiling /home/user/ros2_ws/install/pong_reply_node/lib/python3.10/site-packages/pong_reply_node/pong.py to pong.cpython-310.pyc
+[6.515s] running install_data
+[6.515s] creating /home/user/ros2_ws/install/pong_reply_node/share/ament_index/resource_index/packages
+[6.516s] copying resource/pong_reply_node -> /home/user/ros2_ws/install/pong_reply_node/share/ament_index/resource_index/packages
+[6.516s] copying package.xml -> /home/user/ros2_ws/install/pong_reply_node/share/pong_reply_node
+[6.516s] running install_egg_info
+[6.541s] Copying ../../build/pong_reply_node/pong_reply_node.egg-info to /home/user/ros2_ws/install/pong_reply_node/lib/python3.10/site-packages/pong_reply_node-0.0.0-py3.10.egg-info
+[6.542s] running install_scripts
+[6.723s] Installing pong script to /home/user/ros2_ws/install/pong_reply_node/lib/pong_reply_node
+[6.724s] writing list of installed files to '/home/user/ros2_ws/build/pong_reply_node/install.log'
+[6.759s] Invoked command in '/home/user/ros2_ws/src/pong_reply_node' returned '0': PYTHONPATH=/home/user/ros2_ws/build/pong_reply_node/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/user/ros2_ws/install/pong_reply_node/lib/python3.10/site-packages:${PYTHONPATH} _=/usr/bin/env /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py egg_info --egg-base ../../build/pong_reply_node build --build-base /home/user/ros2_ws/build/pong_reply_node/build install --record /home/user/ros2_ws/build/pong_reply_node/install.log --single-version-externally-managed install_data
